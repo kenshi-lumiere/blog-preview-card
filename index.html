@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+
+    @font-face {
+      font-family: "Figtree-ExtraBold";
+      src: url("assets/fonts/static/Figtree-ExtraBold.ttf");
+    }
+
+    @font-face {
+      font-family: "Figtree-Medium";
+      src: url("assets/fonts/static/Figtree-Medium.ttf");
+    }
+
+    @font-face {
+      font-family: "Figtree-Italic-VariableFont_wght";
+      src: url("assets/fonts/Figtree-Italic-VariableFont_wght.ttf");
+    }
+
+    @font-face {
+      font-family: "Figtree-VariableFont_wght";
+      src: url("assets/fonts/Figtree-VariableFont_wght.ttf");
+    }
+
+    body{
+      height: 100vh;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-direction: column;
+      background-color: hsl(47, 88%, 63%);
+    }
+
+    .card{
+      max-width: 384px;
+      max-height: 527px;
+      width: 100%;
+      height: auto;
+      border-radius: 24px;
+      background-color: hsl(0, 0%, 100%);
+      box-shadow: 8px 8px 0 rgba(0,0,0,1);
+      box-sizing: border-box;
+      border: 1px solid black;
+      margin-top: auto;
+      margin-bottom: auto;
+      padding: 24px;
+      display: flex;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+      gap: 24px;
+      
+    }
+
+    .picture{
+      height: 200px;
+      width: auto;
+      border-radius: 10px;
+      background-image: url("./assets/images/illustration-article.svg");
+      background-size: cover;
+    }
+
+    .text{
+      max-height: 194px; 
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      text-align: start;
+      gap: 12px;
+      font-family: "Figtree-ExtraBold", sans-serif;
+      flex-wrap: nowrap;
+      overflow: auto;
+    }
+
+    h3{
+      max-width: 72px;
+      line-height: 150%;
+      padding: 4px 0;
+      text-align: center;
+      background-color: hsl(47, 88%, 63%);
+      border-radius: 4px; 
+      font-family: "Figtree-ExtraBold", sans-serif;
+      font-size: clamp(12px, 0.6vw + 4px, 14px);
+      
+    }
+
+    h1, h3, p{
+      margin: 0;
+    }
+
+    p{
+      font-family: "Figtree-Medium", sans-serif;
+      font-size: clamp(12px, 0.6vw + 4px, 14px);
+    }
+
+    h1 a{
+      color: black;
+      text-decoration: none;
+      font-family: "Figtree-ExtraBold", sans-serif;
+      font-size: clamp(18px, 1.5vw, 24px);
+    }
+
+    h1 a:hover{
+      color: hsl(47, 88%, 63%);
+    }
+
+    h1 a:active{
+      color: hsl(0, 0%, 42%);
+    }
+
+    h1 a:focus{
+      color: red;
+    }
+
+    .user{
+      height: auto;
+      max-width: 129px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: nowrap;  
+    }
+    #desc{
+      color: hsl(0, 0%, 42%);
+      font-size: clamp(14px, 0.8vw + 1px, 16px);
+      line-height: 150%;
+    }
+    .user img{
+      height: 32px;
+      width: 32px;
+    }
+
+    .user p{
+      font-family: "Figtree-ExtraBold", sans-serif;
+      font-size: 14px;
+    }
+    .attribution { 
+      font-size: 11px; 
+      text-align: center; 
+    }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    @media (max-width: 375px) {
+      .card{
+        max-width: 320px;      /* fits perfectly on 375 screens */
+        padding: 20px;         /* slightly smaller padding */
+        gap: 20px;             /* reduce spacing for tighter layout */
+        border-radius: 20px;   /* proportional radius */
+        box-shadow: 6px 6px 0 rgba(0,0,0,1); /* smaller shadow */
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="picture"></div>
+    <div class="text">
+      <h3>Learning</h3>
+      <p>Published 21 Dec 2023</p>
+      <h1><a href="facebook.com">HTML & CSS foundations</a></h1>
+      <p id="desc">These languages are the backbone of every website, defining structure, content, and presentation.</p>
+    </div>
+    <div class="user">
+      <img src="./assets/images/image-avatar.webp">
+      <p>Greg Hooper</p>
+    </div>
+  </div>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Steven Almazan</a>.
+  </div>
+</body>
+</html>
